@@ -6289,6 +6289,10 @@ paths:
               schema:
                 additionalProperties: false
                 properties:
+                  tos_url:
+                    type: string
+                  privacy_policy_url:
+                    type: string
                   default_archetype:
                     type: string
                   notification_types:
@@ -10294,6 +10298,20 @@ paths:
                         type: boolean
                       muted:
                         type: boolean
+                      available_profile_flag_ids:
+                        type: array
+                        items:
+                          type: integer
+                      pending_profile_flag_id:
+                        type: integer
+                      pending_profile_report_id:
+                        type: integer
+                      pending_profile_report_flag_count:
+                        type: integer
+                      can_report_profile_by_email:
+                        type: boolean
+                      can_submit_profile_dsa_notice:
+                        type: boolean
                       can_ignore_user:
                         type: boolean
                       can_ignore_users:
@@ -11120,6 +11138,20 @@ paths:
                         type: boolean
                       muted:
                         type: boolean
+                      available_profile_flag_ids:
+                        type: array
+                        items:
+                          type: integer
+                      pending_profile_flag_id:
+                        type: integer
+                      pending_profile_report_id:
+                        type: integer
+                      pending_profile_report_flag_count:
+                        type: integer
+                      can_report_profile_by_email:
+                        type: boolean
+                      can_submit_profile_dsa_notice:
+                        type: boolean
                       can_ignore_user:
                         type: boolean
                       can_ignore_users:
@@ -11906,6 +11938,20 @@ paths:
                       ignored:
                         type: boolean
                       muted:
+                        type: boolean
+                      available_profile_flag_ids:
+                        type: array
+                        items:
+                          type: integer
+                      pending_profile_flag_id:
+                        type: integer
+                      pending_profile_report_id:
+                        type: integer
+                      pending_profile_report_flag_count:
+                        type: integer
+                      can_report_profile_by_email:
+                        type: boolean
+                      can_submit_profile_dsa_notice:
                         type: boolean
                       can_ignore_user:
                         type: boolean
