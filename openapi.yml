@@ -10439,12 +10439,18 @@ paths:
                             type: string
                           posts_count:
                             type: integer
+                          category_id:
+                            type: integer
+                          like_count:
+                            type: integer
                         required:
                         - id
                         - title
                         - fancy_title
                         - slug
                         - posts_count
+                        - category_id
+                        - like_count
                       staged:
                         type: boolean
                       can_edit:
@@ -11279,12 +11285,18 @@ paths:
                             type: string
                           posts_count:
                             type: integer
+                          category_id:
+                            type: integer
+                          like_count:
+                            type: integer
                         required:
                         - id
                         - title
                         - fancy_title
                         - slug
                         - posts_count
+                        - category_id
+                        - like_count
                       staged:
                         type: boolean
                       can_edit:
@@ -12080,12 +12092,18 @@ paths:
                             type: string
                           posts_count:
                             type: integer
+                          category_id:
+                            type: integer
+                          like_count:
+                            type: integer
                         required:
                         - id
                         - title
                         - fancy_title
                         - slug
                         - posts_count
+                        - category_id
+                        - like_count
                       staged:
                         type: boolean
                       can_edit:
