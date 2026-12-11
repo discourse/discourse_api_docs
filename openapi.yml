@@ -13662,6 +13662,11 @@ paths:
                   example: '2121-02-22'
                 reason:
                   type: string
+                reason_key:
+                  type: string
+                  description: Key of a preset reason, for example `combative`. The
+                    reason is translated into the recipient’s language and replaces
+                    `reason`.
                 message:
                   type: string
                   description: Will send an email with this message when present
@@ -13670,7 +13675,11 @@ paths:
                   example: delete
               required:
               - suspend_until
-              - reason
+              anyOf:
+              - required:
+                - reason
+              - required:
+                - reason_key
   "/admin/users/{id}/silence.json":
     put:
       summary: Silence a user
@@ -13743,6 +13752,11 @@ paths:
                   example: '2022-06-01T08:00:00.000Z'
                 reason:
                   type: string
+                reason_key:
+                  type: string
+                  description: Key of a preset reason, for example `combative`. The
+                    reason is translated into the recipient’s language and replaces
+                    `reason`.
                 message:
                   type: string
                   description: Will send an email with this message when present
@@ -13751,7 +13765,11 @@ paths:
                   example: delete
               required:
               - silenced_till
-              - reason
+              anyOf:
+              - required:
+                - reason
+              - required:
+                - reason_key
   "/admin/users/{id}/anonymize.json":
     put:
       summary: Anonymize a user
