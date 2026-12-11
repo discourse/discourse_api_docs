@@ -19178,6 +19178,10 @@
                   "reason": {
                     "type": "string"
                   },
+                  "reason_key": {
+                    "type": "string",
+                    "description": "Key of a preset reason, for example `combative`. The\nreason is translated into the recipient’s language and replaces\n`reason`."
+                  },
                   "message": {
                     "type": "string",
                     "description": "Will send an email with this message when present"
@@ -19188,8 +19192,19 @@
                   }
                 },
                 "required": [
-                  "suspend_until",
-                  "reason"
+                  "suspend_until"
+                ],
+                "anyOf": [
+                  {
+                    "required": [
+                      "reason"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "reason_key"
+                    ]
+                  }
                 ]
               }
             }
@@ -19298,6 +19313,10 @@
                   "reason": {
                     "type": "string"
                   },
+                  "reason_key": {
+                    "type": "string",
+                    "description": "Key of a preset reason, for example `combative`. The\nreason is translated into the recipient’s language and replaces\n`reason`."
+                  },
                   "message": {
                     "type": "string",
                     "description": "Will send an email with this message when present"
@@ -19308,8 +19327,19 @@
                   }
                 },
                 "required": [
-                  "silenced_till",
-                  "reason"
+                  "silenced_till"
+                ],
+                "anyOf": [
+                  {
+                    "required": [
+                      "reason"
+                    ]
+                  },
+                  {
+                    "required": [
+                      "reason_key"
+                    ]
+                  }
                 ]
               }
             }
