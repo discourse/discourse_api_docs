@@ -1166,6 +1166,15 @@ paths:
                         type:
                         - string
                         - 'null'
+                      description_mode:
+                        type: string
+                        enum:
+                        - topic
+                        - simple
+                      simple_description:
+                        type:
+                        - string
+                        - 'null'
                       description_excerpt:
                         type:
                         - string
@@ -1427,6 +1436,7 @@ paths:
                     - position
                     - description
                     - description_text
+                    - description_mode
                     - description_excerpt
                     - topic_url
                     - read_restricted
@@ -1488,6 +1498,19 @@ paths:
                   example: f0fcfd
                 style_type:
                   type: string
+                description_mode:
+                  type: string
+                  enum:
+                  - topic
+                  - simple
+                  default: topic
+                simple_description:
+                  type:
+                  - string
+                  - 'null'
+                  maxLength: 1000
+                  description: Markdown source for the category description in Simple
+                    mode.
                 emoji:
                   type: string
                 icon:
@@ -1607,6 +1630,11 @@ paths:
                               type:
                               - string
                               - 'null'
+                            description_mode:
+                              type: string
+                              enum:
+                              - topic
+                              - simple
                             description_excerpt:
                               type:
                               - string
@@ -1713,6 +1741,7 @@ paths:
                           - position
                           - description
                           - description_text
+                          - description_mode
                           - description_excerpt
                           - topic_url
                           - read_restricted
@@ -1810,6 +1839,15 @@ paths:
                         - string
                         - 'null'
                       description_text:
+                        type:
+                        - string
+                        - 'null'
+                      description_mode:
+                        type: string
+                        enum:
+                        - topic
+                        - simple
+                      simple_description:
                         type:
                         - string
                         - 'null'
@@ -2071,6 +2109,7 @@ paths:
                     - position
                     - description
                     - description_text
+                    - description_mode
                     - description_excerpt
                     - topic_url
                     - read_restricted
@@ -2134,6 +2173,19 @@ paths:
                   example: f0fcfd
                 style_type:
                   type: string
+                description_mode:
+                  type: string
+                  enum:
+                  - topic
+                  - simple
+                  default: topic
+                simple_description:
+                  type:
+                  - string
+                  - 'null'
+                  maxLength: 1000
+                  description: Markdown source for the category description in Simple
+                    mode.
                 emoji:
                   type: string
                 icon:
@@ -2451,6 +2503,15 @@ paths:
                         type:
                         - string
                         - 'null'
+                      description_mode:
+                        type: string
+                        enum:
+                        - topic
+                        - simple
+                      simple_description:
+                        type:
+                        - string
+                        - 'null'
                       description_excerpt:
                         type:
                         - string
@@ -2712,6 +2773,7 @@ paths:
                     - position
                     - description
                     - description_text
+                    - description_mode
                     - description_excerpt
                     - topic_url
                     - read_restricted
@@ -6856,12 +6918,19 @@ paths:
                           type:
                           - string
                           - 'null'
+                        description_mode:
+                          type: string
+                          enum:
+                          - topic
+                          - simple
                         description_excerpt:
                           type:
                           - string
                           - 'null'
                         topic_url:
-                          type: string
+                          type:
+                          - string
+                          - 'null'
                         read_restricted:
                           type: boolean
                         permission:
@@ -6964,6 +7033,7 @@ paths:
                       - topic_count
                       - post_count
                       - position
+                      - description_mode
                       - topic_url
                       - read_restricted
                       - permission
