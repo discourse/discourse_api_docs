@@ -1589,6 +1589,19 @@
                             "null"
                           ]
                         },
+                        "description_mode": {
+                          "type": "string",
+                          "enum": [
+                            "topic",
+                            "simple"
+                          ]
+                        },
+                        "simple_description": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
                         "description_excerpt": {
                           "type": [
                             "string",
@@ -1965,6 +1978,7 @@
                         "position",
                         "description",
                         "description_text",
+                        "description_mode",
                         "description_excerpt",
                         "topic_url",
                         "read_restricted",
@@ -2038,6 +2052,22 @@
                   },
                   "style_type": {
                     "type": "string"
+                  },
+                  "description_mode": {
+                    "type": "string",
+                    "enum": [
+                      "topic",
+                      "simple"
+                    ],
+                    "default": "topic"
+                  },
+                  "simple_description": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "maxLength": 1000,
+                    "description": "Markdown source for the category description in Simple\nmode."
                   },
                   "emoji": {
                     "type": "string"
@@ -2207,6 +2237,13 @@
                                   "null"
                                 ]
                               },
+                              "description_mode": {
+                                "type": "string",
+                                "enum": [
+                                  "topic",
+                                  "simple"
+                                ]
+                              },
                               "description_excerpt": {
                                 "type": [
                                   "string",
@@ -2359,6 +2396,7 @@
                               "position",
                               "description",
                               "description_text",
+                              "description_mode",
                               "description_excerpt",
                               "topic_url",
                               "read_restricted",
@@ -2494,6 +2532,19 @@
                           ]
                         },
                         "description_text": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
+                        "description_mode": {
+                          "type": "string",
+                          "enum": [
+                            "topic",
+                            "simple"
+                          ]
+                        },
+                        "simple_description": {
                           "type": [
                             "string",
                             "null"
@@ -2872,6 +2923,7 @@
                         "position",
                         "description",
                         "description_text",
+                        "description_mode",
                         "description_excerpt",
                         "topic_url",
                         "read_restricted",
@@ -2947,6 +2999,22 @@
                   },
                   "style_type": {
                     "type": "string"
+                  },
+                  "description_mode": {
+                    "type": "string",
+                    "enum": [
+                      "topic",
+                      "simple"
+                    ],
+                    "default": "topic"
+                  },
+                  "simple_description": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "maxLength": 1000,
+                    "description": "Markdown source for the category description in Simple\nmode."
                   },
                   "emoji": {
                     "type": "string"
@@ -3400,6 +3468,19 @@
                             "null"
                           ]
                         },
+                        "description_mode": {
+                          "type": "string",
+                          "enum": [
+                            "topic",
+                            "simple"
+                          ]
+                        },
+                        "simple_description": {
+                          "type": [
+                            "string",
+                            "null"
+                          ]
+                        },
                         "description_excerpt": {
                           "type": [
                             "string",
@@ -3776,6 +3857,7 @@
                         "position",
                         "description",
                         "description_text",
+                        "description_mode",
                         "description_excerpt",
                         "topic_url",
                         "read_restricted",
@@ -9583,6 +9665,13 @@
                               "null"
                             ]
                           },
+                          "description_mode": {
+                            "type": "string",
+                            "enum": [
+                              "topic",
+                              "simple"
+                            ]
+                          },
                           "description_excerpt": {
                             "type": [
                               "string",
@@ -9590,7 +9679,10 @@
                             ]
                           },
                           "topic_url": {
-                            "type": "string"
+                            "type": [
+                              "string",
+                              "null"
+                            ]
                           },
                           "read_restricted": {
                             "type": "boolean"
@@ -9740,6 +9832,7 @@
                           "topic_count",
                           "post_count",
                           "position",
+                          "description_mode",
                           "topic_url",
                           "read_restricted",
                           "permission",
