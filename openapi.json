@@ -9974,10 +9974,6 @@
                           },
                           "visible": {
                             "type": "boolean"
-                          },
-                          "configuration_schema": {
-                            "type": "object",
-                            "additionalProperties": true
                           }
                         },
                         "required": [
@@ -9988,8 +9984,7 @@
                           "icon",
                           "svg_icon",
                           "available",
-                          "visible",
-                          "configuration_schema"
+                          "visible"
                         ]
                       }
                     }
@@ -11814,6 +11809,40 @@
                         "string",
                         "null"
                       ]
+                    },
+                    "slow_mode_allowed_groups": {
+                      "type": "array",
+                      "items": {
+                        "type": "object",
+                        "additionalProperties": false,
+                        "properties": {
+                          "id": {
+                            "type": "integer"
+                          },
+                          "name": {
+                            "type": "string"
+                          }
+                        },
+                        "required": [
+                          "id",
+                          "name"
+                        ]
+                      }
+                    },
+                    "slow_mode_notice": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "slow_mode_notice_raw": {
+                      "type": [
+                        "string",
+                        "null"
+                      ]
+                    },
+                    "slow_mode_restricted": {
+                      "type": "boolean"
                     },
                     "details": {
                       "type": "object",
